@@ -2,7 +2,7 @@
   "id": "./",
   "name": "StreamSight Fly Selector",
   "short_name": "StreamSight",
-  "description": "Tactical Fly Fishing & Live USGS Hydrology Engine",
+  "description": "Pennsylvania Master Fly Catalog (160 Patterns / 18 Hatches) & Live USGS Hydrology Engine",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",

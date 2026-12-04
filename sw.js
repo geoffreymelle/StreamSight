@@ -1,7 +1,8 @@
-const CACHE_NAME = 'streamsight-v2';
+const CACHE_NAME = 'streamsight-v3';
 const ASSETS = [
   './',
   './index.html',
+  './flies.json',
   './manifest.json',
   './icon-192.png',
   './icon-512.png'
